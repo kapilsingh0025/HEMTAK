@@ -178,12 +178,12 @@ export function Contact() {
         <div className="contact-card">
           <Mail />
           <span>Email</span>
-          <h3 className="email-text">kapilsingh123789@gmail.com</h3>
+          <h3 className="email-text">hemtak@zohomail.in</h3>
           <p>Send us your project details by email.</p>
 
           <a
             className="btn outline"
-            href="mailto:kapilsingh123789@gmail.com"
+            href="mailto:hemtak@zohomail.in"
           >
             Email Hemtak <ArrowUpRight size={16} />
           </a>
