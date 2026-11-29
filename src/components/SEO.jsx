@@ -1,18 +1,21 @@
-
 import { useEffect } from 'react';
 
 const SITE_URL = 'https://hemtak.vercel.app';
+const DEFAULT_TITLE = 'Hemtak — Build. Grow. Maintain.';
+const DEFAULT_DESCRIPTION =
+  'Build your business online with Hemtak. We create stunning, fast and reliable websites for businesses of every kind.';
 
 export default function SEO({
   title,
-  description,
+  description = DEFAULT_DESCRIPTION,
   path = '/',
   noindex = false
 }) {
   useEffect(() => {
     const fullTitle = title
       ? `${title} | Hemtak`
-      : 'Hemtak | Website Development Company';
+      : DEFAULT_TITLE;
+    const pageUrl = `${SITE_URL}${path}`;
 
     document.title = fullTitle;
 
@@ -31,23 +34,21 @@ export default function SEO({
     }
 
     setMeta('description', description);
-    setMeta(
-      'robots',
-      noindex ? 'noindex, follow' : 'index, follow'
-    );
+    setMeta('robots', noindex ? 'noindex, follow' : 'index, follow');
 
+    setMeta('og:site_name', 'Hemtak', 'property');
     setMeta('og:title', fullTitle, 'property');
     setMeta('og:description', description, 'property');
-    setMeta('og:url', SITE_URL + path, 'property');
+    setMeta('og:url', pageUrl, 'property');
     setMeta('og:type', 'website', 'property');
+    setMeta('og:image', `${SITE_URL}/og-image.png`, 'property');
 
-    setMeta('twitter:card', 'summary');
+    setMeta('twitter:card', 'summary_large_image');
     setMeta('twitter:title', fullTitle);
     setMeta('twitter:description', description);
+    setMeta('twitter:image', `${SITE_URL}/og-image.png`);
 
-    let canonical = document.querySelector(
-      'link[rel="canonical"]'
-    );
+    let canonical = document.querySelector('link[rel="canonical"]');
 
     if (!canonical) {
       canonical = document.createElement('link');
@@ -55,8 +56,7 @@ export default function SEO({
       document.head.appendChild(canonical);
     }
 
-    canonical.href = SITE_URL + path;
-
+    canonical.href = pageUrl;
   }, [title, description, path, noindex]);
 
   return null;
