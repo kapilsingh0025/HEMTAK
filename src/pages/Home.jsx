@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <>
       <SEO
-        title="Website Development Company"
+        title="Build. Grow. Maintain."
         description="Hemtak creates modern business websites, restaurant websites, e-commerce stores and custom web applications."
         path="/"
       />
