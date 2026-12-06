@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, Code2, Globe, ShoppingCart, Utensils, Wrench, RefreshCw, Sparkles, CheckCircle2, Instagram, Facebook, Linkedin, Youtube, Pin } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Code2, Globe, ShoppingCart, Utensils, Wrench, RefreshCw, Sparkles, CheckCircle2, Instagram, Facebook, Linkedin, Pin } from 'lucide-react';
 import { projects, services } from '../data';
 import ProjectCard from '../components/ProjectCard';
 import { WhatsApp } from '../components/Layout';
@@ -13,7 +13,6 @@ const socialLinks = [
   { name: 'Instagram', href: 'https://www.instagram.com/hemtak.digital/', icon: Instagram, detail: 'Follow our latest work and updates' },
   { name: 'Facebook', href: 'https://www.facebook.com/', icon: Facebook, detail: 'Demo link — update with your page' },
   { name: 'LinkedIn', href: 'https://www.linkedin.com/', icon: Linkedin, detail: 'Demo link — update with your profile' },
-  { name: 'YouTube', href: 'https://www.youtube.com/', icon: Youtube, detail: 'Demo link — update with your channel' },
   { name: 'Pinterest', href: 'https://www.pinterest.com/', icon: Pin, detail: 'Demo link — update with your profile' }
 ];
 
