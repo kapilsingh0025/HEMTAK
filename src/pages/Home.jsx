@@ -19,9 +19,9 @@ const icons = { Globe, Utensils, ShoppingCart, Code2, Wrench, RefreshCw };
 
 const socialLinks = [
   { name: 'Instagram', href: 'https://www.instagram.com/hemtak.digital/', icon: Instagram, detail: 'Follow our latest work and updates' },
-  { name: 'Facebook', href: 'https://www.facebook.com/', icon: Facebook, detail: 'Demo link — update with your page' },
-  { name: 'LinkedIn', href: 'https://www.linkedin.com/', icon: Linkedin, detail: 'Demo link — update with your profile' },
-  { name: 'Pinterest', href: 'https://www.pinterest.com/', icon: Pin, detail: 'Demo link — update with your profile' }
+  { name: 'Facebook', href: 'https://www.facebook.com/', icon: Facebook, detail: '#' },
+  { name: 'LinkedIn', href: 'https://www.linkedin.com/', icon: Linkedin, detail: '#' },
+  { name: 'Pinterest', href: 'https://www.pinterest.com/', icon: Pin, detail: '#' }
 ];
 
 export default function Home() {
