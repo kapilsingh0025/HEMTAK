@@ -1,13 +1,21 @@
 
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, Code2, Globe, ShoppingCart, Utensils, Wrench, RefreshCw, Sparkles, CheckCircle2 } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Code2, Globe, ShoppingCart, Utensils, Wrench, RefreshCw, Sparkles, CheckCircle2, Instagram, Facebook, Linkedin, Youtube, Pin } from 'lucide-react';
 import { projects, services } from '../data';
 import ProjectCard from '../components/ProjectCard';
 import { WhatsApp } from '../components/Layout';
 import SEO from '../components/SEO';
 
 const icons = { Globe, Utensils, ShoppingCart, Code2, Wrench, RefreshCw };
+
+const socialLinks = [
+  { name: 'Instagram', href: 'https://www.instagram.com/hemtak.digital/', icon: Instagram, detail: 'Follow our latest work and updates' },
+  { name: 'Facebook', href: 'https://www.facebook.com/', icon: Facebook, detail: 'Demo link — update with your page' },
+  { name: 'LinkedIn', href: 'https://www.linkedin.com/', icon: Linkedin, detail: 'Demo link — update with your profile' },
+  { name: 'YouTube', href: 'https://www.youtube.com/', icon: Youtube, detail: 'Demo link — update with your channel' },
+  { name: 'Pinterest', href: 'https://www.pinterest.com/', icon: Pin, detail: 'Demo link — update with your profile' }
+];
 
 export default function Home() {
   return (
@@ -92,6 +100,31 @@ export default function Home() {
               <div><b>02</b><span><strong>Built for real-world use</strong><small>Responsive experiences for mobile, tablet and desktop.</small></span></div>
               <div><b>03</b><span><strong>Support beyond launch</strong><small>Maintenance and improvements as your business grows.</small></span></div>
             </div>
+          </div>
+        </section>
+
+        <section className="social-section wrap" aria-labelledby="social-heading">
+          <div className="social-heading">
+            <span className="eyebrow">Stay connected</span>
+            <h2 id="social-heading">Follow <em>Hemtak</em> on social media</h2>
+            <p>See our latest website projects, creative ideas and digital updates.</p>
+          </div>
+          <div className="social-grid">
+            {socialLinks.map(({ name, href, icon: Icon, detail }) => (
+              <a
+                className="social-card"
+                href={href}
+                key={name}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${name} — ${detail}`}
+                title={`${name} — ${detail}`}
+              >
+                <Icon aria-hidden="true" />
+                <span><strong>{name}</strong><small>{detail}</small></span>
+                <ArrowUpRight className="social-arrow" aria-hidden="true" />
+              </a>
+            ))}
           </div>
         </section>
 
